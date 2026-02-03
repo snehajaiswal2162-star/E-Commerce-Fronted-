@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Cheese Beef Burger",
+    "price": "$5.99",
+    "image": "./img/burger.png"
+  },
+  {
+    "id": 2,
+    "name": "Pizza",
+    "price": "$9.49",
+    "image": "./img/pizza.png"
+  },
+  {
+    "id": 3,
+    "name": "Chicken roll",
+    "price": "$4.49",
+    "image": "./img/chicken-roll.png"
+  },
+  {
+    "id": 4,
+    "name": "Lasagna",
+    "price": "$4.99",
+    "image": "./img/lasagna.png"
+  },
+  {
+    "id": 5,
+    "name": "Sandwich",
+    "price": "$8.99",
+    "image": "./img/sandwich.png"
+  },
+  {
+    "id": 6,
+    "name": "Fried Chicken",
+    "price": "$5.49",
+    "image": "./img/fried-chicken.png"
+  },
+  {
+    "id": 7,
+    "name": "Spaghetti",
+    "price": "$6.29",
+    "image": "./img/spaghetti.png"
+  },
+  {
+    "id": 8,
+    "name": "Spring roll",
+    "price": "$4.59",
+    "image": "./img/spring-roll.png"
+  }
+]

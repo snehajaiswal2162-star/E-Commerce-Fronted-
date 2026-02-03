@@ -1,0 +1,131 @@
+<!-- signup page if you want any sign related to signup to login you can use it -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            min-height: 200vh;
+        }
+
+        nav{
+            padding: 20px;
+        }
+
+        .model{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: rgba(0,0,0,0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        .hidden{
+            display: none;
+        }
+
+        .model-box{
+            background-color: #fff;
+            width: 320px;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            position: relative;
+            animation: popup 0.3s ease;
+        }
+
+        @keyframes popup {
+            0%{
+                transform: scale(0.8);
+                opacity: 0;
+            }100%{
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        #closesignup{
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        .model-box input{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 9px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .signup-btn{
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 20px;
+            background-color: teal;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="opensignup">Open signup</div>
+    </nav>
+
+    <div class="model hidden" id="signupmodel">
+        <div class="model-box" >
+            <span id="closesignup">&times;</span> <h2>sign up</h2>
+
+            <input type="text" placeholder="username">
+            <input type="email" placeholder="email">
+            <input type="password" placeholder="password">
+
+            <button class="signup-btn">Sign up</button>
+
+        </div>
+    </div>
+
+    <script>
+        const model = document.getElementById('signupmodel')
+        const openBtn = document.querySelector('.opensignup')
+        const closeBtn = document.getElementById('closesignup')
+
+        openBtn.addEventListener('click',() => {
+            model.classList.remove('hidden')
+            document.body.style.overflow = 'hidden' 
+        })
+
+        closeBtn.addEventListener('click', () => {
+            model.classList.add('hidden')
+            document.body.style.overflow = 'auto'
+        })
+
+        model.addEventListener('click', (e) => {
+            if(e.target === model){
+                document.body.style.overflow = 'auto'
+                model.classList.add('hidden')
+            }
+        })
+    </script>
+
+</body>
+</html>
